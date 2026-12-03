@@ -1,4 +1,5 @@
 # EMH Autoupdater
+[Remote Documentation](RemoteDocs.md)
 
 The EMH Autoupdater is a server-based version of my original and private Lua implementation, which required the script maintainer to manually update remote references after every game update that broke compatibility.
 
