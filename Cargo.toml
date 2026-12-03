@@ -1,0 +1,25 @@
+[package]
+name = "auto_updater"
+version = "1.0.0"
+edition = "2024"
+description = "EMH Autoupdater"
+license = "MIT"
+publish = false
+
+[dependencies]
+axum = "0.8"
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+dotenvy = "0.15"
+log = "0.4"
+regex = "1"
+reqwest = { version = "0.12", default-features = false }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "process", "signal", "sync", "time"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = true
+strip = true
